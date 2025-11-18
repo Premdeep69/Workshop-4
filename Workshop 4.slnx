@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Task7.md" />
+  </Folder>
+  <Project Path="Task1/Task1.csproj" Id="78fcfcdf-80c4-41d3-a687-281b866e964b" />
+  <Project Path="Task2/Task2.csproj" Id="b2a82c42-b090-499a-9b14-9f303fa6f6cf" />
+  <Project Path="Task3/Task3.csproj" Id="65837e93-9c87-462f-a757-ee37c29bd98c" />
+  <Project Path="Task4/Task4.csproj" Id="e4adad17-a05c-4067-9c77-462aab0381bd" />
+  <Project Path="Task5/Task5.csproj" Id="fa316112-ae3d-4ec8-89ec-852b751f88c1" />
+  <Project Path="Task6/Task6.csproj" Id="fb983412-3dc5-4109-a31a-b25db53d68f4" />
+</Solution>
