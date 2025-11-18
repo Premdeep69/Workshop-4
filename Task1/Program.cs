@@ -9,14 +9,14 @@ class Program
 		Student s2 = new Student();
 
 		// Assign values to instance fields for object 1
-		s1.Name = "Ram";
+		s1.Name = "Premdeep";
 		s1.Age = 20;
-		s1.Address = "Kathmandu";
+		s1.Address = "Dharan";
 
 		// Assign values to instance fields for object 2
-		s2.Name = "Sita";
+		s2.Name = "Rita";
 		s2.Age = 19;
-		s2.Address = "Lalitpur";
+		s2.Address = "Dharan";
 
 		// Display values of object 1
 		Console.WriteLine("Student 1 Details:");

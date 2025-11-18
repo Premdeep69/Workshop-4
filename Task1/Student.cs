@@ -6,5 +6,5 @@
 	public string Address;
 
 	// 1 static field (shared among all objects)
-	public static string SchoolName = "ABC International School";
+	public static string SchoolName = "Vijayapur College";
 }
